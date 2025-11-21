@@ -1,0 +1,361 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{730A82E3-CDD7-454E-9A3D-4416C785FE2C}|UnitTestProject1\\UnitTestProject1.csproj|c:\\users\\markm\\desktop\\up\\application\\mosaicis\\unittestproject1\\unittest4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{730A82E3-CDD7-454E-9A3D-4416C785FE2C}|UnitTestProject1\\UnitTestProject1.csproj|solutionrelative:unittestproject1\\unittest4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{730A82E3-CDD7-454E-9A3D-4416C785FE2C}|UnitTestProject1\\UnitTestProject1.csproj|c:\\users\\markm\\desktop\\up\\application\\mosaicis\\unittestproject1\\unittest3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{730A82E3-CDD7-454E-9A3D-4416C785FE2C}|UnitTestProject1\\UnitTestProject1.csproj|solutionrelative:unittestproject1\\unittest3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{730A82E3-CDD7-454E-9A3D-4416C785FE2C}|UnitTestProject1\\UnitTestProject1.csproj|c:\\users\\markm\\desktop\\up\\application\\mosaicis\\unittestproject1\\unittest2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{730A82E3-CDD7-454E-9A3D-4416C785FE2C}|UnitTestProject1\\UnitTestProject1.csproj|solutionrelative:unittestproject1\\unittest2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{730A82E3-CDD7-454E-9A3D-4416C785FE2C}|UnitTestProject1\\UnitTestProject1.csproj|c:\\users\\markm\\desktop\\up\\application\\mosaicis\\unittestproject1\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{730A82E3-CDD7-454E-9A3D-4416C785FE2C}|UnitTestProject1\\UnitTestProject1.csproj|solutionrelative:unittestproject1\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{730A82E3-CDD7-454E-9A3D-4416C785FE2C}|UnitTestProject1\\UnitTestProject1.csproj|c:\\users\\markm\\desktop\\up\\application\\mosaicis\\unittestproject1\\partnermodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{730A82E3-CDD7-454E-9A3D-4416C785FE2C}|UnitTestProject1\\UnitTestProject1.csproj|solutionrelative:unittestproject1\\partnermodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{730A82E3-CDD7-454E-9A3D-4416C785FE2C}|UnitTestProject1\\UnitTestProject1.csproj|c:\\users\\markm\\desktop\\up\\application\\mosaicis\\unittestproject1\\ordermodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{730A82E3-CDD7-454E-9A3D-4416C785FE2C}|UnitTestProject1\\UnitTestProject1.csproj|solutionrelative:unittestproject1\\ordermodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{730A82E3-CDD7-454E-9A3D-4416C785FE2C}|UnitTestProject1\\UnitTestProject1.csproj|c:\\users\\markm\\desktop\\up\\application\\mosaicis\\unittestproject1\\testmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{730A82E3-CDD7-454E-9A3D-4416C785FE2C}|UnitTestProject1\\UnitTestProject1.csproj|solutionrelative:unittestproject1\\testmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88C77164-76DA-43D6-ACB4-BF9DCBCF86DF}|MosaicIS\\MosaicIS.csproj|c:\\users\\markm\\desktop\\up\\application\\mosaicis\\mosaicis\\partnersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88C77164-76DA-43D6-ACB4-BF9DCBCF86DF}|MosaicIS\\MosaicIS.csproj|solutionrelative:mosaicis\\partnersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88C77164-76DA-43D6-ACB4-BF9DCBCF86DF}|MosaicIS\\MosaicIS.csproj|c:\\users\\markm\\desktop\\up\\application\\mosaicis\\mosaicis\\partnerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88C77164-76DA-43D6-ACB4-BF9DCBCF86DF}|MosaicIS\\MosaicIS.csproj|solutionrelative:mosaicis\\partnerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88C77164-76DA-43D6-ACB4-BF9DCBCF86DF}|MosaicIS\\MosaicIS.csproj|c:\\users\\markm\\desktop\\up\\application\\mosaicis\\mosaicis\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88C77164-76DA-43D6-ACB4-BF9DCBCF86DF}|MosaicIS\\MosaicIS.csproj|solutionrelative:mosaicis\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88C77164-76DA-43D6-ACB4-BF9DCBCF86DF}|MosaicIS\\MosaicIS.csproj|c:\\users\\markm\\desktop\\up\\application\\mosaicis\\mosaicis\\partner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88C77164-76DA-43D6-ACB4-BF9DCBCF86DF}|MosaicIS\\MosaicIS.csproj|solutionrelative:mosaicis\\partner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88C77164-76DA-43D6-ACB4-BF9DCBCF86DF}|MosaicIS\\MosaicIS.csproj|c:\\users\\markm\\desktop\\up\\application\\mosaicis\\mosaicis\\partnereditform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88C77164-76DA-43D6-ACB4-BF9DCBCF86DF}|MosaicIS\\MosaicIS.csproj|solutionrelative:mosaicis\\partnereditform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88C77164-76DA-43D6-ACB4-BF9DCBCF86DF}|MosaicIS\\MosaicIS.csproj|c:\\users\\markm\\desktop\\up\\application\\mosaicis\\mosaicis\\partnereditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88C77164-76DA-43D6-ACB4-BF9DCBCF86DF}|MosaicIS\\MosaicIS.csproj|solutionrelative:mosaicis\\partnereditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88C77164-76DA-43D6-ACB4-BF9DCBCF86DF}|MosaicIS\\MosaicIS.csproj|c:\\users\\markm\\desktop\\up\\application\\mosaicis\\mosaicis\\basedataform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88C77164-76DA-43D6-ACB4-BF9DCBCF86DF}|MosaicIS\\MosaicIS.csproj|solutionrelative:mosaicis\\basedataform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88C77164-76DA-43D6-ACB4-BF9DCBCF86DF}|MosaicIS\\MosaicIS.csproj|c:\\users\\markm\\desktop\\up\\application\\mosaicis\\mosaicis\\partnerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88C77164-76DA-43D6-ACB4-BF9DCBCF86DF}|MosaicIS\\MosaicIS.csproj|solutionrelative:mosaicis\\partnerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88C77164-76DA-43D6-ACB4-BF9DCBCF86DF}|MosaicIS\\MosaicIS.csproj|c:\\users\\markm\\desktop\\up\\application\\mosaicis\\mosaicis\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88C77164-76DA-43D6-ACB4-BF9DCBCF86DF}|MosaicIS\\MosaicIS.csproj|solutionrelative:mosaicis\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88C77164-76DA-43D6-ACB4-BF9DCBCF86DF}|MosaicIS\\MosaicIS.csproj|C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\mosaicis\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88C77164-76DA-43D6-ACB4-BF9DCBCF86DF}|MosaicIS\\MosaicIS.csproj|solutionrelative:mosaicis\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88C77164-76DA-43D6-ACB4-BF9DCBCF86DF}|MosaicIS\\MosaicIS.csproj|C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\mosaicis\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88C77164-76DA-43D6-ACB4-BF9DCBCF86DF}|MosaicIS\\MosaicIS.csproj|solutionrelative:mosaicis\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88C77164-76DA-43D6-ACB4-BF9DCBCF86DF}|MosaicIS\\MosaicIS.csproj|C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\mosaicis\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88C77164-76DA-43D6-ACB4-BF9DCBCF86DF}|MosaicIS\\MosaicIS.csproj|solutionrelative:mosaicis\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88C77164-76DA-43D6-ACB4-BF9DCBCF86DF}|MosaicIS\\MosaicIS.csproj|C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\mosaicis\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88C77164-76DA-43D6-ACB4-BF9DCBCF86DF}|MosaicIS\\MosaicIS.csproj|solutionrelative:mosaicis\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest4.cs",
+              "DocumentMoniker": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\UnitTestProject1\\UnitTest4.cs",
+              "RelativeDocumentMoniker": "UnitTestProject1\\UnitTest4.cs",
+              "ToolTip": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\UnitTestProject1\\UnitTest4.cs",
+              "RelativeToolTip": "UnitTestProject1\\UnitTest4.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T07:36:58.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest3.cs",
+              "DocumentMoniker": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\UnitTestProject1\\UnitTest3.cs",
+              "RelativeDocumentMoniker": "UnitTestProject1\\UnitTest3.cs",
+              "ToolTip": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\UnitTestProject1\\UnitTest3.cs",
+              "RelativeToolTip": "UnitTestProject1\\UnitTest3.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA3wCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T07:36:41.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UnitTest2.cs",
+              "DocumentMoniker": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\UnitTestProject1\\UnitTest2.cs",
+              "RelativeDocumentMoniker": "UnitTestProject1\\UnitTest2.cs",
+              "ToolTip": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\UnitTestProject1\\UnitTest2.cs",
+              "RelativeToolTip": "UnitTestProject1\\UnitTest2.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAkwC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T07:36:23.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\UnitTestProject1\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "UnitTestProject1\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\UnitTestProject1\\UnitTest1.cs",
+              "RelativeToolTip": "UnitTestProject1\\UnitTest1.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAkwDQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T07:35:48.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TestModels.cs",
+              "DocumentMoniker": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\UnitTestProject1\\TestModels.cs",
+              "RelativeDocumentMoniker": "UnitTestProject1\\TestModels.cs",
+              "ToolTip": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\UnitTestProject1\\TestModels.cs",
+              "RelativeToolTip": "UnitTestProject1\\TestModels.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA3wDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T07:33:19.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderModelTests.cs",
+              "DocumentMoniker": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\UnitTestProject1\\OrderModelTests.cs",
+              "RelativeDocumentMoniker": "UnitTestProject1\\OrderModelTests.cs",
+              "ToolTip": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\UnitTestProject1\\OrderModelTests.cs",
+              "RelativeToolTip": "UnitTestProject1\\OrderModelTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T07:31:46.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PartnerModelTests.cs",
+              "DocumentMoniker": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\UnitTestProject1\\PartnerModelTests.cs",
+              "RelativeDocumentMoniker": "UnitTestProject1\\PartnerModelTests.cs",
+              "ToolTip": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\UnitTestProject1\\PartnerModelTests.cs",
+              "RelativeToolTip": "UnitTestProject1\\PartnerModelTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T07:30:10.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PartnerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\MosaicIS\\PartnerRepository.cs",
+              "RelativeDocumentMoniker": "MosaicIS\\PartnerRepository.cs",
+              "ToolTip": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\MosaicIS\\PartnerRepository.cs",
+              "RelativeToolTip": "MosaicIS\\PartnerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T07:19:16.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Partner.cs",
+              "DocumentMoniker": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\MosaicIS\\Partner.cs",
+              "RelativeDocumentMoniker": "MosaicIS\\Partner.cs",
+              "ToolTip": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\MosaicIS\\Partner.cs",
+              "RelativeToolTip": "MosaicIS\\Partner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T07:19:06.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PartnersForm.cs",
+              "DocumentMoniker": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\MosaicIS\\PartnersForm.cs",
+              "RelativeDocumentMoniker": "MosaicIS\\PartnersForm.cs",
+              "ToolTip": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\MosaicIS\\PartnersForm.cs",
+              "RelativeToolTip": "MosaicIS\\PartnersForm.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAWwIoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T06:54:23.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\MosaicIS\\MainForm.cs",
+              "RelativeDocumentMoniker": "MosaicIS\\MainForm.cs",
+              "ToolTip": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\MosaicIS\\MainForm.cs",
+              "RelativeToolTip": "MosaicIS\\MainForm.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAqwGMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:06:47.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BaseDataForm.cs",
+              "DocumentMoniker": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\MosaicIS\\BaseDataForm.cs",
+              "RelativeDocumentMoniker": "MosaicIS\\BaseDataForm.cs",
+              "ToolTip": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\MosaicIS\\BaseDataForm.cs",
+              "RelativeToolTip": "MosaicIS\\BaseDataForm.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAkwDwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T06:53:24.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PartnerEditForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\MosaicIS\\PartnerEditForm.Designer.cs",
+              "RelativeDocumentMoniker": "MosaicIS\\PartnerEditForm.Designer.cs",
+              "ToolTip": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\MosaicIS\\PartnerEditForm.Designer.cs",
+              "RelativeToolTip": "MosaicIS\\PartnerEditForm.Designer.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAkwJkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T07:01:47.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PartnerEditForm.cs",
+              "DocumentMoniker": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\MosaicIS\\PartnerEditForm.cs",
+              "RelativeDocumentMoniker": "MosaicIS\\PartnerEditForm.cs",
+              "ToolTip": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\MosaicIS\\PartnerEditForm.cs",
+              "RelativeToolTip": "MosaicIS\\PartnerEditForm.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAkwEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T06:54:56.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PartnerService.cs",
+              "DocumentMoniker": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\MosaicIS\\PartnerService.cs",
+              "RelativeDocumentMoniker": "MosaicIS\\PartnerService.cs",
+              "ToolTip": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\MosaicIS\\PartnerService.cs",
+              "RelativeToolTip": "MosaicIS\\PartnerService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAzwB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T06:56:38.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\MosaicIS\\ProductService.cs",
+              "RelativeDocumentMoniker": "MosaicIS\\ProductService.cs",
+              "ToolTip": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\MosaicIS\\ProductService.cs",
+              "RelativeToolTip": "MosaicIS\\ProductService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAmwDgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T06:46:28.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\MosaicIS\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "MosaicIS\\DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\MosaicIS\\DatabaseHelper.cs",
+              "RelativeToolTip": "MosaicIS\\DatabaseHelper.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAkwIwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T11:57:02.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DatabaseInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\MosaicIS\\DatabaseInitializer.cs",
+              "RelativeDocumentMoniker": "MosaicIS\\DatabaseInitializer.cs",
+              "ToolTip": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\MosaicIS\\DatabaseInitializer.cs",
+              "RelativeToolTip": "MosaicIS\\DatabaseInitializer.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T12:19:37.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\MosaicIS\\LoginForm.cs",
+              "RelativeDocumentMoniker": "MosaicIS\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\MosaicIS\\LoginForm.cs",
+              "RelativeToolTip": "MosaicIS\\LoginForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:22:17.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\MosaicIS\\MainForm.cs",
+              "RelativeDocumentMoniker": "MosaicIS\\MainForm.cs",
+              "ToolTip": "C:\\Users\\markm\\Desktop\\up\\application\\MosaicIS\\MosaicIS\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MosaicIS\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:05:15.513Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
